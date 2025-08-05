@@ -1,0 +1,2 @@
+# sqlzoopracticequestions
+sqlzoo practice questions
